@@ -1,0 +1,22 @@
+{
+  "name": "Global · ONI monthly",
+  "hosts": [
+    "www.cpc.ncep.noaa.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "global_oni_monthly",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "GLOBAL_CLIMATE_ONI_MONTHLY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
